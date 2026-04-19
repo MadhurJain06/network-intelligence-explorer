@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+networkx
+pandas
+numpy
+psycopg2-binary
+sqlalchemy
+python-dotenv
